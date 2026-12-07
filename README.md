@@ -14,6 +14,7 @@ Projetos práticos do Google Cybersecurity Professional Certificate, com foco em
 | Gestão de ativos | [Controle de acesso](gestao-de-ativos/controle-de-acesso/) | Análise de logs, autenticação e autorização, AAA, offboarding |
 | Gestão de ativos | [Avaliação de vulnerabilidade](gestao-de-ativos/avaliacao-de-vulnerabilidade/) | Análise de risco qualitativa, NIST SP 800-30, MFA, defesa em profundidade |
 | Gestão de ativos | [USB no estacionamento](gestao-de-ativos/usb-no-estacionamento/) | USB baiting, engenharia social, PII, mentalidade do atacante |
+| Detecção e resposta | [Diário de incidentes](deteccao-e-resposta/diario-de-incidentes/) | Documentação de incidentes, 5 W's, phishing, ransomware |
 
 ## Autor
 

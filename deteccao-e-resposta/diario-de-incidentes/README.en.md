@@ -1,0 +1,42 @@
+[Português](README.md) · **English**
+
+# Incident handler's journal: ransomware at a health care clinic
+
+> **Context:** Google Cybersecurity Professional Certificate (Sound the Alarm: Detection and Response course)
+> **Skills:** incident documentation, 5 W's, phishing and ransomware analysis
+
+## Project description
+
+In this activity, I wrote the first entry in my incident handler's journal. The scenario is a small U.S. health care clinic that suffered a ransomware attack. Employees could not open files, like medical records, and a ransom note appeared on their computers.
+
+My job was to read the scenario and organize the information using the 5 W's (who, what, when, where and why). I did not use any security tools because the activity was only about documentation.
+
+The completed journal is in [`incident-handlers-journal-en.pdf`](incident-handlers-journal-en.pdf).
+
+## How the attack happened
+
+| Step | What happened |
+|---|---|
+| 1. Phishing | Several employees received targeted phishing emails with a malicious attachment |
+| 2. Malware | The attachment was downloaded and installed malware on the computer |
+| 3. Ransomware | With access to the network, the attackers encrypted critical files |
+| 4. Ransom | A note demanded a large sum of money in exchange for the decryption key |
+| 5. Response | The clinic shut down its systems, reported the incident and asked for technical help |
+
+## Analysis with the 5 W's
+
+| Question | Answer |
+|---|---|
+| **Who** caused the incident? | An organized group of unethical hackers known for attacking health care and transportation companies. |
+| **What** happened? | The attackers sent phishing emails with a malicious attachment and got into the network. Then, they used ransomware to encrypt the clinic's files and demanded a ransom payment. |
+| **When** did the incident occur? | On Tuesday morning, at about 9:00 a.m. |
+| **Where** did the incident happen? | At a small U.S. health care clinic, on the company's computers and network. |
+| **Why** did the incident happen? | The incident happened because the malicious attachment in a phishing email was downloaded, which installed malware and gave the attackers access. The motivation seems to be financial because the ransom note demanded a large sum of money. |
+
+**Additional notes.** Did the clinic have backups to recover the files without paying the ransom, since paying does not guarantee getting the key? I think training employees to recognize phishing would help prevent another attack.
+
+## What I learned
+
+- The 5 W's help turn a confusing story into a short record that is easy to understand.
+- A single email attachment can stop an entire company. At a clinic, this also affects the patients.
+- It is important to separate what the scenario says from what I think. That is why I left my questions in the additional notes.

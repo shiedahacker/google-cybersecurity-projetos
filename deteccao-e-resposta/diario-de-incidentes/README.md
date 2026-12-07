@@ -1,0 +1,42 @@
+**Português** · [English](README.en.md)
+
+# Diário de incidentes: ransomware em uma clínica de saúde
+
+> **Contexto:** Google Cybersecurity Professional Certificate (curso Sound the Alarm: Detection and Response)
+> **Habilidades:** documentação de incidentes, 5 W's, análise de phishing e ransomware
+
+## Descrição do projeto
+
+Nesta atividade, fiz o primeiro registro do meu diário de incidentes. O cenário é uma pequena clínica de saúde dos EUA que sofreu um ataque de ransomware. Os funcionários não conseguiam abrir arquivos, como os registros médicos, e uma nota de resgate apareceu nos computadores.
+
+Meu trabalho foi ler o cenário e organizar as informações usando os 5 W's (quem, o que, quando, onde e por que). Não usei nenhuma ferramenta de segurança, porque a atividade era só de documentação.
+
+O diário preenchido está em [`diario-de-incidentes.pdf`](diario-de-incidentes.pdf).
+
+## Como o ataque aconteceu
+
+| Etapa | O que aconteceu |
+|---|---|
+| 1. Phishing | Vários funcionários receberam e-mails de phishing direcionados, com um anexo malicioso |
+| 2. Malware | O anexo foi baixado e instalou malware no computador |
+| 3. Ransomware | Com acesso à rede, os invasores criptografaram os arquivos essenciais |
+| 4. Resgate | Uma nota pedia uma grande soma de dinheiro em troca da chave de descriptografia |
+| 5. Resposta | A clínica desligou os sistemas, relatou o incidente e pediu ajuda técnica |
+
+## Análise com os 5 W's
+
+| Pergunta | Resposta |
+|---|---|
+| **Quem** causou o incidente? | Um grupo organizado de hackers antiéticos, conhecido por atacar empresas de saúde e de transporte. |
+| **O que** aconteceu? | Os invasores enviaram e-mails de phishing com um anexo malicioso e conseguiram entrar na rede. Depois, usaram um ransomware para criptografar os arquivos da clínica e pediram um resgate em dinheiro. |
+| **Quando** ocorreu o incidente? | Na terça-feira de manhã, por volta das 9h00. |
+| **Onde** ocorreu o incidente? | Em uma pequena clínica de saúde dos EUA, nos computadores e na rede da empresa. |
+| **Por que** ocorreu o incidente? | O incidente ocorreu porque o anexo malicioso de um e-mail de phishing foi baixado, o que instalou malware e deu acesso aos invasores. A motivação parece ser financeira, porque a nota de resgate pedia uma grande soma de dinheiro. |
+
+**Notas adicionais.** Será que a clínica tinha backups para recuperar os arquivos sem pagar o resgate, já que pagar não garante receber a chave? Acho que treinar os funcionários para reconhecer phishing ajudaria a evitar outro ataque.
+
+## O que aprendi
+
+- Os 5 W's ajudam a transformar uma história confusa em um registro curto e fácil de entender.
+- Um único anexo de e-mail pode parar uma empresa inteira. Em uma clínica, isso afeta também os pacientes.
+- É importante separar o que o cenário diz do que eu acho. Por isso, deixei minhas dúvidas nas notas adicionais.
