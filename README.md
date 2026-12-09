@@ -15,6 +15,7 @@ Projetos práticos do Google Cybersecurity Professional Certificate, com foco em
 | Gestão de ativos | [Avaliação de vulnerabilidade](gestao-de-ativos/avaliacao-de-vulnerabilidade/) | Análise de risco qualitativa, NIST SP 800-30, MFA, defesa em profundidade |
 | Gestão de ativos | [USB no estacionamento](gestao-de-ativos/usb-no-estacionamento/) | USB baiting, engenharia social, PII, mentalidade do atacante |
 | SIEM | [Diário de incidentes](SIEM/diario-de-incidentes/) | Documentação de incidentes, 5 W's, phishing, ransomware |
+| SIEM | [Comparação entre Wireshark e tcpdump](SIEM/comparacao-wireshark-tcpdump/) | Análise de tráfego, captura de pacotes, filtros de captura e de exibição |
 
 ## Autor
 
