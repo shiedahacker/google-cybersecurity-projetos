@@ -13,6 +13,12 @@ Meu trabalho foi ler o cenário e organizar as informações usando os 5 W's (qu
 
 O diário preenchido está em [`diario-de-incidentes.pdf`](diario-de-incidentes.pdf). Vou acrescentar novos registros ao longo do curso.
 
+## Visualização do diário
+
+![Registro 1 do diário](registro-1.png)
+
+![Registro 2 do diário](registro-2.png)
+
 ## Como o ataque aconteceu
 
 | Etapa | O que aconteceu |

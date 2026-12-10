@@ -13,6 +13,12 @@ My job was to read the scenario and organize the information using the 5 W's (wh
 
 The completed journal is in [`incident-handlers-journal-en.pdf`](incident-handlers-journal-en.pdf). I will add new entries throughout the course.
 
+## Journal preview
+
+![Journal entry 1](entry-1-en.png)
+
+![Journal entry 2](entry-2-en.png)
+
 ## How the attack happened
 
 | Step | What happened |
