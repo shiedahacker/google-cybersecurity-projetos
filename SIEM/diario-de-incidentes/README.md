@@ -11,7 +11,7 @@ Nesta atividade, fiz o primeiro registro do meu diário de incidentes. O cenári
 
 Meu trabalho foi ler o cenário e organizar as informações usando os 5 W's (quem, o que, quando, onde e por que). Não usei nenhuma ferramenta de segurança, porque a atividade era só de documentação.
 
-O diário preenchido está em [`diario-de-incidentes.pdf`](diario-de-incidentes.pdf).
+O diário preenchido está em [`diario-de-incidentes.pdf`](diario-de-incidentes.pdf). Vou acrescentar novos registros ao longo do curso.
 
 ## Como o ataque aconteceu
 
@@ -34,6 +34,10 @@ O diário preenchido está em [`diario-de-incidentes.pdf`](diario-de-incidentes.
 | **Por que** ocorreu o incidente? | O incidente ocorreu porque o anexo malicioso de um e-mail de phishing foi baixado, o que instalou malware e deu acesso aos invasores. A motivação parece ser financeira, porque a nota de resgate pedia uma grande soma de dinheiro. |
 
 **Notas adicionais.** Será que a clínica tinha backups para recuperar os arquivos sem pagar o resgate, já que pagar não garante receber a chave? Acho que treinar os funcionários para reconhecer phishing ajudaria a evitar outro ataque.
+
+## Registro 2: hash malicioso no VirusTotal
+
+No segundo registro, documentei a investigação de um malware que chegou por e-mail em uma planilha protegida por senha. Usei o VirusTotal para confirmar que o arquivo é malicioso e encontrar outros IoCs. A análise completa está no projeto [Pirâmide da Dor com VirusTotal](../piramide-da-dor-virustotal/).
 
 ## O que aprendi
 

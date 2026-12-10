@@ -11,7 +11,7 @@ In this activity, I wrote the first entry in my incident handler's journal. The 
 
 My job was to read the scenario and organize the information using the 5 W's (who, what, when, where and why). I did not use any security tools because the activity was only about documentation.
 
-The completed journal is in [`incident-handlers-journal-en.pdf`](incident-handlers-journal-en.pdf).
+The completed journal is in [`incident-handlers-journal-en.pdf`](incident-handlers-journal-en.pdf). I will add new entries throughout the course.
 
 ## How the attack happened
 
@@ -34,6 +34,10 @@ The completed journal is in [`incident-handlers-journal-en.pdf`](incident-handle
 | **Why** did the incident happen? | The incident happened because the malicious attachment in a phishing email was downloaded, which installed malware and gave the attackers access. The motivation seems to be financial because the ransom note demanded a large sum of money. |
 
 **Additional notes.** Did the clinic have backups to recover the files without paying the ransom, since paying does not guarantee getting the key? I think training employees to recognize phishing would help prevent another attack.
+
+## Entry 2: malicious hash on VirusTotal
+
+In the second entry, I documented the investigation of malware that arrived by email in a password-protected spreadsheet. I used VirusTotal to confirm that the file is malicious and to find other IoCs. The full analysis is in the [Pyramid of Pain with VirusTotal](../piramide-da-dor-virustotal/README.en.md) project.
 
 ## What I learned
 

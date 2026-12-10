@@ -16,6 +16,7 @@ Projetos práticos do Google Cybersecurity Professional Certificate, com foco em
 | Gestão de ativos | [USB no estacionamento](gestao-de-ativos/usb-no-estacionamento/) | USB baiting, engenharia social, PII, mentalidade do atacante |
 | SIEM | [Diário de incidentes](SIEM/diario-de-incidentes/) | Documentação de incidentes, 5 W's, phishing, ransomware |
 | SIEM | [Comparação entre Wireshark e tcpdump](SIEM/comparacao-wireshark-tcpdump/) | Análise de tráfego, captura de pacotes, filtros de captura e de exibição |
+| SIEM | [Pirâmide da Dor com VirusTotal](SIEM/piramide-da-dor-virustotal/) | VirusTotal, IoCs, Pirâmide da Dor, MITRE ATT&CK |
 
 ## Autor
 
