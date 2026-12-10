@@ -11,6 +11,16 @@ Meu trabalho foi entender o que levou ao vazamento, estudar o controle de menor 
 
 O documento preenchido está em [`vazamento-de-dados.pdf`](vazamento-de-dados.pdf). Ele segue o modelo original do curso, em inglês.
 
+### Visualização
+
+![Página 1](pagina-1.png)
+
+![Página 2](pagina-2.png)
+
+![Página 3](pagina-3.png)
+
+![Página 4](pagina-4.png)
+
 ## O incidente
 
 1. Em uma reunião, um gerente de vendas deu à equipe acesso a uma pasta de documentos internos. A pasta tinha arquivos de um produto ainda não anunciado, análises de clientes e materiais de divulgação.

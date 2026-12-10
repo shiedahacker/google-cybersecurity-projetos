@@ -13,6 +13,10 @@ Instead of plugging the drive into a normal computer, I used a virtual machine i
 
 The completed exercise is in [`parking-lot-usb-en.pdf`](parking-lot-usb-en.pdf). There is also a Portuguese version in [`usb-no-estacionamento.pdf`](usb-no-estacionamento.pdf).
 
+### Preview
+
+![Page 1](page-1-en.png)
+
 ## What was on the USB drive
 
 The drive seemed to belong to Jorge Bailey, the hospital's HR manager.

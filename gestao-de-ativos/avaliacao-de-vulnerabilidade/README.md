@@ -13,6 +13,12 @@ O problema é que esse banco de dados está aberto ao público desde que a empre
 
 O relatório preenchido está em [`avaliacao-de-vulnerabilidade.pdf`](avaliacao-de-vulnerabilidade.pdf). Também tem a versão em inglês em [`vulnerability-assessment-en.pdf`](vulnerability-assessment-en.pdf).
 
+### Visualização
+
+![Página 1](pagina-1.png)
+
+![Página 2](pagina-2.png)
+
 ## O sistema avaliado
 
 | Item | Detalhe |

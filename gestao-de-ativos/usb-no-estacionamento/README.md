@@ -13,6 +13,10 @@ Em vez de conectar o pendrive em um computador comum, usei uma máquina virtual 
 
 O exercício preenchido está em [`usb-no-estacionamento.pdf`](usb-no-estacionamento.pdf). Também tem a versão em inglês em [`parking-lot-usb-en.pdf`](parking-lot-usb-en.pdf).
 
+### Visualização
+
+![Página 1](pagina-1.png)
+
 ## O que tinha no pendrive
 
 O pendrive parecia ser de Jorge Bailey, gerente de RH do hospital.

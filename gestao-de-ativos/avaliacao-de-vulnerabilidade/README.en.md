@@ -13,6 +13,12 @@ The problem is that this database has been open to the public since the company 
 
 The completed report is in [`vulnerability-assessment-en.pdf`](vulnerability-assessment-en.pdf). There is also a Portuguese version in [`avaliacao-de-vulnerabilidade.pdf`](avaliacao-de-vulnerabilidade.pdf).
 
+### Preview
+
+![Page 1](page-1-en.png)
+
+![Page 2](page-2-en.png)
+
 ## The system
 
 | Item | Detail |

@@ -9,6 +9,14 @@ Nesta atividade, o cenário era o de uma equipe de segurança de um banco comerc
 
 O documento preenchido está em [`registro-de-riscos.pdf`](registro-de-riscos.pdf). Ele segue o modelo original do curso, em inglês.
 
+### Visualização
+
+![Página 1](pagina-1.png)
+
+![Página 2](pagina-2.png)
+
+![Página 3](pagina-3.png)
+
 ## Ambiente operacional
 
 - O banco fica em uma área costeira com baixo índice de criminalidade.

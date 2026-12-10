@@ -11,6 +11,12 @@ Meu trabalho foi fazer a contabilização do incidente: analisar o registro de e
 
 A planilha preenchida está em [`controle-de-acesso.pdf`](controle-de-acesso.pdf). O registro de eventos e o diretório de funcionários usados na análise estão em [`exercicio-de-contabilizacao.xlsx`](exercicio-de-contabilizacao.xlsx).
 
+### Visualização
+
+![Página 1](pagina-1.png)
+
+![Página 2](pagina-2.png)
+
 ## As evidências
 
 **Registro de eventos**
