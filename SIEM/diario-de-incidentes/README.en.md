@@ -19,6 +19,8 @@ The completed journal is in [`incident-handlers-journal-en.pdf`](incident-handle
 
 ![Journal entry 2](entry-2-en.png)
 
+![Journal entry 3](entry-3-en.png)
+
 ## How the attack happened
 
 | Step | What happened |
@@ -44,6 +46,10 @@ The completed journal is in [`incident-handlers-journal-en.pdf`](incident-handle
 ## Entry 2: malicious hash on VirusTotal
 
 In the second entry, I documented the investigation of malware that arrived by email in a password-protected spreadsheet. I used VirusTotal to confirm that the file is malicious and to find other IoCs. The full analysis is in the [Pyramid of Pain with VirusTotal](../piramide-da-dor-virustotal/README.en.md) project.
+
+## Entry 3: phishing alert ticket
+
+In the third entry, I followed the phishing playbook to investigate ticket A-2703 and decided to escalate it to level two because the attachment was malicious. The full analysis is in the [Phishing alert ticket](../tiquete-de-alerta-phishing/README.en.md) project.
 
 ## What I learned
 

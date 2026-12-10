@@ -19,6 +19,8 @@ O diário preenchido está em [`diario-de-incidentes.pdf`](diario-de-incidentes.
 
 ![Registro 2 do diário](registro-2.png)
 
+![Registro 3 do diário](registro-3.png)
+
 ## Como o ataque aconteceu
 
 | Etapa | O que aconteceu |
@@ -44,6 +46,10 @@ O diário preenchido está em [`diario-de-incidentes.pdf`](diario-de-incidentes.
 ## Registro 2: hash malicioso no VirusTotal
 
 No segundo registro, documentei a investigação de um malware que chegou por e-mail em uma planilha protegida por senha. Usei o VirusTotal para confirmar que o arquivo é malicioso e encontrar outros IoCs. A análise completa está no projeto [Pirâmide da Dor com VirusTotal](../piramide-da-dor-virustotal/).
+
+## Registro 3: tíquete de alerta de phishing
+
+No terceiro registro, segui o playbook de phishing para investigar o tíquete A-2703 e decidi encaminhá-lo ao nível 2, porque o anexo era malicioso. A análise completa está no projeto [Tíquete de alerta de phishing](../tiquete-de-alerta-phishing/).
 
 ## O que aprendi
 
