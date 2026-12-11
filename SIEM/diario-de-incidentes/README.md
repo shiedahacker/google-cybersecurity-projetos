@@ -21,6 +21,8 @@ O diário preenchido está em [`diario-de-incidentes.pdf`](diario-de-incidentes.
 
 ![Registro 3 do diário](registro-3.png)
 
+![Registro 4 do diário](registro-4.png)
+
 ## Como o ataque aconteceu
 
 | Etapa | O que aconteceu |
@@ -50,6 +52,10 @@ No segundo registro, documentei a investigação de um malware que chegou por e-
 ## Registro 3: tíquete de alerta de phishing
 
 No terceiro registro, segui o playbook de phishing para investigar o tíquete A-2703 e decidi encaminhá-lo ao nível 2, porque o anexo era malicioso. A análise completa está no projeto [Tíquete de alerta de phishing](../tiquete-de-alerta-phishing/).
+
+## Registro 4: revisão do relatório final
+
+No quarto registro, revisei o relatório final de uma violação de dados causada por navegação forçada em um aplicativo de e-commerce. A análise completa está no projeto [Revisão do relatório final](../revisao-relatorio-final/).
 
 ## O que aprendi
 

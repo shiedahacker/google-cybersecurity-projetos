@@ -21,6 +21,8 @@ The completed journal is in [`incident-handlers-journal-en.pdf`](incident-handle
 
 ![Journal entry 3](entry-3-en.png)
 
+![Journal entry 4](entry-4-en.png)
+
 ## How the attack happened
 
 | Step | What happened |
@@ -50,6 +52,10 @@ In the second entry, I documented the investigation of malware that arrived by e
 ## Entry 3: phishing alert ticket
 
 In the third entry, I followed the phishing playbook to investigate ticket A-2703 and decided to escalate it to level two because the attachment was malicious. The full analysis is in the [Phishing alert ticket](../tiquete-de-alerta-phishing/README.en.md) project.
+
+## Entry 4: final report review
+
+In the fourth entry, I reviewed the final report of a data breach caused by forced browsing in an e-commerce application. The full analysis is in the [Final report review](../revisao-relatorio-final/README.en.md) project.
 
 ## What I learned
 
